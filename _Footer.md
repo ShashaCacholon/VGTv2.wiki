@@ -1,5 +1,5 @@
 ### _Footer
-*Info*
+*Info*/
 About Us
 
 Contact Us
