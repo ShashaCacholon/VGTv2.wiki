@@ -1,12 +1,12 @@
 ### _Footer
-Info
+*Info*
 About Us
 
 Contact Us
 
 Disclaimer
 
-Categories
+*Categories*
 Home
 
 Information
@@ -17,7 +17,7 @@ VGtv Services
 
 additional info
 
-Links
+*Links*
 Weather
 
 Sunrise & Sunset
