@@ -1,27 +1,9 @@
 ### _Footer
-*Info*/
-About Us
-
-Contact Us
-
-Disclaimer
-
-*Categories*
-Home
-
-Information
-
-VGtv Services
-
- Videos
-
-additional info
-
-*Links*
-Weather
-
-Sunrise & Sunset
-
-Currency Convertor
-
-Mobile App
+*Info* | *Categories* | *Links*
+ ----  |  ----------- |  -----
+About Us | Home
+Contact Us | Information | Weather
+Disclaimer | VGtv Services | Sunrise & Sunset
+/ | Videos | Currency Convertor
+/ | additional info | Mobile App
+ 
